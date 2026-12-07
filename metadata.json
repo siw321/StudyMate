@@ -1,0 +1,6 @@
+{
+  "name": "StudyMate",
+  "description": "A friendly, experienced academic mentor that turns a student's study situation into a short, prioritised action plan they can start today.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
